@@ -1194,3 +1194,25 @@ footer {
         padding: 100px 6%;
     }
 }
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.project-links a {
+    display: inline-block;
+    padding: 11px 20px;
+    border: 1px solid #8b3044;
+    color: #f4eee8;
+    text-decoration: none;
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+.project-links a:hover {
+    background: #8b3044;
+    color: #ffffff;
+}
